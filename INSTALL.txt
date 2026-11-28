@@ -1,0 +1,26 @@
+TB SDSV Drum Machine (2026 MAC) - stand-alone Simmons SDS-V drum machine app
+Universal (Apple Silicon + Intel), macOS 11 Big Sur and later.
+
+1. INSTALL
+   Drag "TB SDSV Drum Machine.app" into your Applications folder.
+
+2. LET macOS OPEN IT
+   The app is signed on your Mac only (there's no Apple Developer account), so
+   macOS blocks it until you clear the download tag. Open Terminal and run these
+   one line at a time:
+
+   cd /Applications
+   ls | grep -i sdsv
+   sudo xattr -cr "TB SDSV Drum Machine.app"
+   sudo codesign --force --deep --sign - "TB SDSV Drum Machine.app"
+
+   (The ls line just shows the app is there. Type your Mac password when asked;
+   nothing shows while you type.)
+
+   Then open it from Applications as normal.
+
+No samples are needed: the seven SDS-V modules (KICK, SNARE, HI HAT, TOM 1,
+TOM 2, TOM 3, CYMBAL) are synthesised. The MODULE RACK button (or key 5) opens
+the modules' knobs, trimmers and program buttons.
+
+The window scales: drag its corner. Everything else is in the README on GitHub.
